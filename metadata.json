@@ -1,0 +1,6 @@
+{
+  "name": "TalentLink",
+  "description": "Plateforme web de recrutement moderne mettant en relation recruteurs et candidats avec matching de profils assisté par IA, messagerie intégrée et tableaux de bord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
